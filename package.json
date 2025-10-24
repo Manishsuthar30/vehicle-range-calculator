@@ -10,6 +10,16 @@
   "author": "CS 160 course staff",
   "license": "UNLICENSED",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^4.19.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Apratim08/Cleanomatics-Coding-Assessment.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Apratim08/Cleanomatics-Coding-Assessment/issues"
+  },
+  "homepage": "https://github.com/Apratim08/Cleanomatics-Coding-Assessment#readme"
 }
